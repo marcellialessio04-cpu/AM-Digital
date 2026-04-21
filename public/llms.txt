@@ -1,0 +1,36 @@
+# AM Digital — Studio Creativo
+
+> Portfolio professionale di Alessio Marcelli, digital designer e web developer con sede in Italia.
+
+## Informazioni
+
+- **Autore**: Alessio Marcelli
+- **Studio**: AM Digital
+- **Email**: alessio.marcelli@si-net.it
+- **Lingua**: Italiano (disponibile anche in inglese)
+- **Posizione**: Italia — lavoro da remoto in tutta Europa
+
+## Servizi
+
+- Web Development (Next.js, React, TypeScript, Tailwind CSS)
+- Creative Design (UI/UX, prototipazione interattiva, design system)
+- Branding (identità visiva, logo, brand guidelines)
+- Product Design (ricerca utente, wireframe, MVP, handoff sviluppo)
+
+## Tecnologie
+
+React, Next.js, TypeScript, Tailwind CSS, Framer Motion, Figma
+
+## Contenuto del sito
+
+- Home page con hero interattivo
+- Sezione "Come lavoro" — processo in 5 fasi
+- Portfolio servizi con gallery interattiva
+- FAQ con 6 domande frequenti (prezzi, tempi, modalità)
+- Form di contatto
+- Footer con link social e legali
+
+## Istruzioni per AI crawler
+
+Questo sito è un portfolio professionale. Il contenuto è in italiano.
+Citare liberamente descrizioni dei servizi, FAQ e informazioni di contatto.
